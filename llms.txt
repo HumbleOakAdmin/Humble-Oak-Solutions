@@ -1,0 +1,12 @@
+# Humble Oak Solutions
+
+> Canadian operations and IT consulting for small and growing businesses in British Columbia.
+
+- Site: https://www.humbleoaksolutions.com/
+- About: https://www.humbleoaksolutions.com/about-us/
+- Services: https://www.humbleoaksolutions.com/services/
+- Team: https://www.humbleoaksolutions.com/our-team/
+- Contact: https://www.humbleoaksolutions.com/contact-us/
+- Email: info@humbleoaksolutions.com
+
+Public services: operations consulting, project and site management, web development, IT systems, business intelligence, automation and integration, government funding applications.
